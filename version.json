@@ -1,0 +1,6 @@
+{
+  "version": "0.1.0",
+  "file": "Descargar-XML-CDR-PDF-Instalador-v0.1.0.exe",
+  "url": "https://github.com/fred-cg/Descargar-XML-CDR-PDF/raw/main/Descargar-XML-CDR-PDF-Instalador-v0.1.0.exe",
+  "notas": "Versión inicial v0.1.0: Consulta SIRE Compras/Ventas, descarga masiva XML/CDR/PDF con visor oficial UBL 2.1, validación masiva CPE/RUC, exportación directa a Excel y actualizador automático."
+}
