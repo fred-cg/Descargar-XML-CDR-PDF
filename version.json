@@ -1,5 +1,6 @@
-﻿{
-  "version": "0.1.0",
-  "url": "https://github.com/fred-cg/Descargar-XML-CDR-PDF/releases/download/v0.1.0/Descargar-XML-CDR-PDF-Instalador-v0.1.0.exe",
-  "notes": "Versión inicial v0.1.0. Instalador profesional en español (Windows 64-bit) y actualizador automático integrado."
+{
+    "version":  "0.1.2",
+    "file":  "Descargar-XML-CDR-PDF-Instalador-v0.1.2.exe",
+    "url":  "https://github.com/fred-cg/Descargar-XML-CDR-PDF/releases/download/v0.1.2/Descargar-XML-CDR-PDF-Instalador-v0.1.2.exe",
+    "notas":  "Actualizacion v0.1.2: login SOL sin deteccion de robot, orden cronologico SIRE, extraccion de detalle solo con Detalle XML, mejoras de UI e instalador sin pantalla de licencia."
 }
